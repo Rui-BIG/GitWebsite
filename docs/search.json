@@ -26,5 +26,12 @@
     "title": "Welcome To My Blog",
     "section": "",
     "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "GitWebsite/index.html",
+    "href": "GitWebsite/index.html",
+    "title": "GitWebsite",
+    "section": "",
+    "text": "No matching items"
   }
 ]
